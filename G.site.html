@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luan & Geowanna</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #000;
+    color: #fff;
+}
+
+.header {
+    background: #000;
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+    border-bottom: 1px solid #222;
+    position: sticky;
+    top: 0;
+}
+
+.feed {
+    max-width: 500px;
+    margin: 30px auto;
+}
+
+.post {
+    background: #111;
+    border: 1px solid #222;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.post-header {
+    padding: 12px;
+    font-weight: bold;
+}
+
+.post img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+.post-icons {
+    padding: 10px;
+    font-size: 22px;
+}
+
+.post-icons span {
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+.like-btn {
+    transition: 0.2s;
+}
+
+.liked {
+    color: red;
+}
+
+.likes-count {
+    font-size: 14px;
+    padding: 0 10px;
+}
+
+.caption {
+    padding: 0 10px 15px 10px;
+    font-size: 14px;
+}
+
+.caption b {
+    margin-right: 5px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">luan ❤️ geowanna</div>
+
+<div class="feed">
+
+    <!-- REPITA ESSE BLOCO 7 VEZES -->
+    <div class="post">
+        <div class="post-header">luan & geowanna</div>
+        <img src="foto1.jpg">
+        <div class="post-icons">
+            <span class="like-btn">🤍</span>
+            <span>💬</span>
+            <span>📤</span>
+        </div>
+        <div class="likes-count">0 curtidas</div>
+        <div class="caption">
+            <b>luan</b> Hoje é o seu dia, minha princesa ✨
+        </div>
+    </div>
+
+    <div class="post">
+        <div class="post-header">luan & geowanna</div>
+        <img src="foto2.jpg">
+        <div class="post-icons">
+            <span class="like-btn">🤍</span>
+            <span>💬</span>
+            <span>📤</span>
+        </div>
+        <div class="likes-count">0 curtidas</div>
+        <div class="caption">
+            <b>luan</b> Nosso sorriso favorito 😍
+        </div>
+    </div>
+
+    <div class="post">
+        <div class="post-header">luan & geowanna</div>
+        <img src="foto3.jpg">
+        <div class="post-icons">
+            <span class="like-btn">🤍</span>
+            <span>💬</span>
+            <span>📤</span>
+        </div>
+        <div class="likes-count">0 curtidas</div>
+        <div class="caption">
+            <b>luan</b> Um dia inesquecível 💫
+        </div>
+    </div>
+
+    <div class="post">
+        <div class="post-header">luan & geowanna</div>
+        <img src="foto4.jpg">
+        <div class="post-icons">
+            <span class="like-btn">🤍</span>
+            <span>💬</span>
+            <span>📤</span>
+        </div>
+        <div class="likes-count">0 curtidas</div>
+        <div class="caption">
+            <b>luan</b> A melhor companhia ❤️
+        </div>
+    </div>
+
+    <div class="post">
+        <div class="post-header">luan & geowanna</div>
+        <img src="foto5.jpg">
+        <div class="post-icons">
+            <span class="like-btn">🤍</span>
+            <span>💬</span>
+            <span>📤</span>
+        </div>
+        <div class="likes-count">0 curtidas</div>
+        <div class="caption">
+            <b>luan</b> Nossa aventura favorita 🌍
+        </div>
+    </div>
+
+    <div class="post">
+        <div class="post-header">luan & geowanna</div>
+        <img src="foto6.jpg">
+        <div class="post-icons">
+            <span class="like-btn">🤍</span>
+            <span>💬</span>
+            <span>📤</span>
+        </div>
+        <div class="likes-count">0 curtidas</div>
+        <div class="caption">
+            <b>luan</b> Momentos simples e eternos ✨
+        </div>
+    </div>
+
+    <div class="post">
+        <div class="post-header">luan & geowanna</div>
+        <img src="foto7.jpg">
+        <div class="post-icons">
+            <span class="like-btn">🤍</span>
+            <span>💬</span>
+            <span>📤</span>
+        </div>
+        <div class="likes-count">0 curtidas</div>
+        <div class="caption">
+            <b>luan</b> Te escolheria todos os dias 💖
+        </div>
+    </div>
+
+</div>
+
+<script>
+document.querySelectorAll('.post').forEach(post => {
+    const likeBtn = post.querySelector('.like-btn');
+    const likesCount = post.querySelector('.likes-count');
+    let liked = false;
+    let count = 0;
+
+    likeBtn.addEventListener('click', () => {
+        liked = !liked;
+        if (liked) {
+            count++;
+            likeBtn.textContent = "❤️";
+            likeBtn.classList.add("liked");
+        } else {
+            count--;
+            likeBtn.textContent = "🤍";
+            likeBtn.classList.remove("liked");
+        }
+        likesCount.textContent = count + " curtidas";
+    });
+});
+</script>
+
+</body>
+</html>
